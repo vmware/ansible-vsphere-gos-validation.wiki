@@ -69,7 +69,7 @@ Below example is creating a new fork from web browser.
 $ git config --global user.email "you@example.com"
 $ git config --global user.name "Your Name"
 ```
-4. Clone the forked repository to your development host locally. Please refer to [this doc](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls) and prepare your personal access token to be used for git, or use other authentication method for git.
+4. Clone the forked repository to your development host locally, please refer to [this doc](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls), prepare your personal access token or use other authentication method to be used for git.
 ```
 $ git clone https://github.com/YOUR_NAME/ansible-vsphere-gos-validation.git
 ```
