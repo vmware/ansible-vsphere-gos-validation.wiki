@@ -4,7 +4,7 @@ This project is used as the automation test suite for guest OS validation on vSp
 So that setting up the development environment of this project need to install an Ansible control node firstly.
 For more information on how to install Ansible, please refer to this [Ansible doc](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html#control-node-requirements).
 
-## Setup from scratch
+## Setup from Scratch
 
 Below sample steps on how to setup the environment from scratch are executed in Ubuntu 22.04.1 live server virtual machine, which is used as the Ansible control node or development host. Please adjust the commands according to the OS type or version you are using.
 
@@ -35,7 +35,7 @@ ansible [core 2.14.1]
   libyaml = True
 ```
 
-## Use docker image
+## Setup Using Docker Image
 
 Along with each [release](https://github.com/vmware/ansible-vsphere-gos-validation/releases) of this project, we also publish a docker image, which contains dependencies and the released source code of this project based on Photon OS. You can launch this docker image in a container to do testing or developing. Below sample steps on how to setup development environment in a container are executed in Ubuntu 22.04.1 live server virtual machine. Please adjust the commands according to the OS type and version you are using.
 
