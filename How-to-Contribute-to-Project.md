@@ -63,6 +63,7 @@ Below example is creating a new fork from web browser.
 1. Login to github with your user account from web browser.
 2. Go to project [ansible-vsphere-gos-validation](https://github.com/vmware/ansible-vsphere-gos-validation) page, click 'Fork' to get a copy of this repository as below.
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/41371902/208844173-7a69204e-63b2-4b4f-a3ae-09b70483cf57.png">
+
 3. Login to the development host, open terminal and set your account's default identity.
 ```
 $ git config --global user.email "you@example.com"
