@@ -80,8 +80,60 @@ $ git remote add upstream https://github.com/vmware/ansible-vsphere-gos-validati
 6. Check the remote repository settings.
 ```
 $ git remote -v
-origin	https://github.com/YOUR NAME/ansible-vsphere-gos-validation.git (fetch)
-origin	https://github.com/YOUR NAME/ansible-vsphere-gos-validation.git (push)
+origin	https://github.com/YOUR_NAME/ansible-vsphere-gos-validation.git (fetch)
+origin	https://github.com/YOUR_NAME/ansible-vsphere-gos-validation.git (push)
 upstream	https://github.com/vmware/ansible-vsphere-gos-validation.git (fetch)
 upstream	https://github.com/vmware/ansible-vsphere-gos-validation.git (push)
 ```
+
+## Make Changes
+
+1. Go to project directory, e.g., '/home/test/ansible-vsphere-gos-validation/', install dependent Python packages and Ansible collections using requirements files.
+```
+$ pip install -r requirements.txt
+$ ansible-galaxy install -r requirements.yml
+```
+2. Get the current branch status.
+```
+$ git branch
+* main
+```
+3. Create a new development branch and checkout it, you can do the changes based on this branch, not on 'main' branch.
+```
+$ git checkout -b <branch name>
+Switched to a new branch <branch name>
+```
+4. Make changes to the latest source code to fix issues or add new features. Then do testing on your changes. 
+5. After testing passed, execute below commands to submit your changes. When Git prompts you for your password, enter your personal access token if you are using this authentication method.
+```
+# show changed files
+$ git status
+
+# add changed file to commit
+$ git add <file> 
+
+# create a new commit
+$ git commit -s -m ‘commit description’
+
+# submit the commits
+$ git push origin <branch name> 
+```
+
+## Create Pull Request
+
+1. After you push the commits, in an opened web browser, go to https://github.com/vmware/ansible-vsphere-gos-validation/pulls to create a new merge request with your commits. If your commit is not displayed in the ‘Pull requests‘ tab to indicate that you can create new pull request based on this commit, you can just click “New pull request” button as below:
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/41371902/208846475-ef470e1a-fc54-4518-a5d7-6bc7476c1fee.png">
+
+2. Input and select the development branch in your repository as the compared one as below:
+<img width="410" alt="image" src="https://user-images.githubusercontent.com/41371902/208846554-431d6fc3-054c-4ac9-bca6-3bec9a540217.png">
+
+Improve the name of pull request, if there is corresponding issue to fix in the ‘Issues’ page, input ‘Fixes #issue number’ and describe how you fix this issue and the testing result.
+
+3. After your pull request created, we’ll review the code change and run regression testing with this change. When testing passed and comments on the code change are resolved, we’ll approve and merge this pull request to the main branch.
+
+### Docs for Reference
+
+1. [Change logs](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/changelogs/changelog.yml) in each release.
+2. [Common tasks list](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/common/README.md) for Linux/Windows VM Configuration or ESXi configuration.
+3. [Configuration files](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/autoinstall/README.md) for guest OS automatic installation.
+4. Test case development [guide](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/docs/TESTCASE_DEV_GUIDE.md).
