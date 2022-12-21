@@ -6,7 +6,7 @@ For more information on how to install Ansible, please refer to this [Ansible do
 
 ## Setup from scratch
 
-Below sample steps on how to setup the environment are executed in a Ubuntu 22.04.1 live server virtual machine, which is used as the Ansible control node or development host. Please adjust the commands according to the OS type or version you are using.
+Below sample steps on how to setup the environment from scratch are executed in Ubuntu 22.04.1 live server virtual machine, which is used as the Ansible control node or development host. Please adjust the commands according to the OS type or version you are using.
 
 1. Make sure 'Python 3.9 or newer' is installed, e.g.,
 ```
