@@ -124,10 +124,10 @@ $ git push origin <branch name>
 1. After you push the commits, in an opened web browser, go to [Pull requests](https://github.com/vmware/ansible-vsphere-gos-validation/pulls) page to create a new merge request with your commits. Click 'New pull request' button as below:
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/41371902/208846475-ef470e1a-fc54-4518-a5d7-6bc7476c1fee.png">
 
-2. Input and select the development branch in your repository as the compared one as below. Improve the name of pull request, if there is corresponding issue to fix in the 'Issues' page, input 'Fixes #issue number' and describe how you fix this issue and the testing result.
+2. Input and select the development branch in your repository as the compared one as below. Improve the name of pull request, if there is corresponding issue to fix in the 'Issues' page, input 'Fixes #issue_number', describe how you fix this issue and the testing result.
 <img width="410" alt="image" src="https://user-images.githubusercontent.com/41371902/208846554-431d6fc3-054c-4ac9-bca6-3bec9a540217.png">
 
-3. After your pull request created, we'll review the code change and run regression testing with this change. When testing passed and comments on the code change are resolved, we’ll approve and merge this pull request to the main branch.
+3. After your pull request created, we'll review the code change and run regression testing with this change if required. When testing passed and comments on the code change are resolved, the reviewer will approve and merge this pull request to the main branch.
 
 ## Docs for Reference
 
