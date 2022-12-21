@@ -17,7 +17,7 @@ Python 3.10.6
 ```
 $ sudo apt-get install python3-pip
 ```
-3. Install 'ansible-core', we recommend always install the latest [ansible-core](https://pypi.org/project/ansible-core/) release, then install required Ansible collections with their latest releases in next part.
+3. Install 'ansible-core', we recommend always use the latest [ansible-core](https://pypi.org/project/ansible-core/), and latest version of required Ansible collections.
 ```
 $ python3 -m pip install --user ansible-core
 ```
