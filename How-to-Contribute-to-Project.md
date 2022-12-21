@@ -131,7 +131,7 @@ Improve the name of pull request, if there is corresponding issue to fix in the 
 
 3. After your pull request created, we’ll review the code change and run regression testing with this change. When testing passed and comments on the code change are resolved, we’ll approve and merge this pull request to the main branch.
 
-### Docs for Reference
+## Docs for Reference
 
 1. [Change logs](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/changelogs/changelog.yml) in each release.
 2. [Common tasks list](https://github.com/vmware/ansible-vsphere-gos-validation/blob/main/common/README.md) for Linux/Windows VM Configuration or ESXi configuration.
